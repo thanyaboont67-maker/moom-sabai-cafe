@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+/* --- ตั้งค่าพื้นฐาน --- */
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #fdfbf7; /* สีครีมอ่อนๆ */
+    color: #5a4e4d;
+}
+
+/* --- เมนูบาร์ (Navbar) --- */
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* ทำให้เมนูเด้งเมื่อเอาเมาส์ชี้ */
+.nav-link {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* สูตรเด้งดึ๋ง */
+}
+.nav-link:hover {
+    color: #8d6e63 !important;
+    transform: translateY(-3px) scale(1.1); /* ลอยขึ้นและขยาย */
+    text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- ปุ่มหลัก (ปุ่มสีน้ำตาล) --- */
+.btn-main {
+    background-color: #8d6e63;
+    color: white;
+    border-radius: 50px;
+    padding: 10px 35px;
+    border: none;
+    font-weight: 600;
+    /* เอฟเฟกต์การเปลี่ยนผ่าน */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 5px 15px rgba(141, 110, 99, 0.3);
+}
+
+/* 1. เมื่อเอาเมาส์ชี้ (Hover) - ปุ่มจะลอยขึ้นและขยาย */
+.btn-main:hover {
+    background-color: #6d4c41;
+    color: white;
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 25px rgba(141, 110, 99, 0.4);
+}
+
+/* 2. เมื่อกดปุ่ม (Active) - ปุ่มจะยุบลงเหมือนสปริง */
+.btn-main:active {
+    transform: translateY(2px) scale(0.95);
+    box-shadow: 0 2px 5px rgba(141, 110, 99, 0.4);
+}
+
+/* --- การ์ดเมนูและรูปภาพ (Card) --- */
+/* แถมให้! ทำให้รูปเมนูลอยขึ้นเมื่อชี้ */
+.card {
+    transition: all 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-10px); /* ลอยขึ้นสูงๆ */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+
+/* --- ส่วนหัวของแต่ละหน้า --- */
+.page-header {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center;
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    margin-bottom: 30px;
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: #3e2723;
+    color: #d7ccc8;
+    padding: 40px 0;
+    margin-top: 50px;
+}
